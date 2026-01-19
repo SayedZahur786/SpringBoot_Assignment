@@ -1,0 +1,31 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Spring Boot",
+      "type": "shell",
+      "command": "${workspaceFolder}\\class_assignment\\mvnw.cmd",
+      "args": [
+        "spring-boot:run"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}\\class_assignment"
+      },
+      "isBackground": false,
+      "problemMatcher": []
+    },
+    {
+      "label": "Test",
+      "type": "shell",
+      "command": "${workspaceFolder}\\class_assignment\\mvnw.cmd",
+      "args": [
+        "test"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}\\class_assignment"
+      },
+      "isBackground": false,
+      "problemMatcher": []
+    }
+  ]
+}
